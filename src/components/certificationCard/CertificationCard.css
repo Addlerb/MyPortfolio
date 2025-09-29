@@ -11,7 +11,7 @@
 .cert-header {
   margin: 0;
   border-radius: 8px 8px 0 0;
-  color: var(--text); /* Uses theme.text (now #D2691E) */
+  color: var(--text); 
 }
 
 .logo_img {
@@ -30,21 +30,21 @@
   font-size: 18px;
   font-weight: bold;
   margin: 0 0 10px 0;
-  color: var(--text); /* Uses theme.text (now #D2691E) */
+  color: var(--text); 
 }
 
 .cert-body-subtitle {
   font-family: "Google Sans Regular";
   font-size: 14px;
   margin: 0 0 5px 0;
-  color: var(--secondaryText); /* Uses theme.secondaryText (now #D2691E) */
+  color: var(--secondaryText); 
 }
 
 .cert-body-year {
   font-family: "Google Sans Regular";
   font-size: 14px;
   margin: 0 0 10px 0;
-  color: var(--secondaryText); /* Uses theme.secondaryText (now #D2691E) */
+  color: var(--secondaryText); 
 }
 
 .credential-link button {

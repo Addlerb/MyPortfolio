@@ -9,8 +9,8 @@ const seo = {
   og: {
     title: "Abdulsalam Adeyanju | Software Engineer Portfolio",
     type: "website",
-    url: "https://yourportfolio.com", // Replace with your actual portfolio URL (e.g., https://abdulsalam-portfolio.vercel.app)
-    image: "https://yourportfolio.com/images/profile.jpg", // Replace with a professional image URL
+    url: "https://yourportfolio.com",
+    image: "https://yourportfolio.com/images/profile.jpg", 
     site_name: "Abdulsalam Adeyanju Portfolio",
   },
   twitter: {

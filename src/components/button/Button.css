@@ -18,8 +18,6 @@
   letter-spacing: 2px;
 }
 .main-button:hover {
-  /* background-color: #ffffff; */
-  /* color: black; */
   transition: ease-in 0.3s;
 }
 .project-button {

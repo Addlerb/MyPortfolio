@@ -1,10 +1,10 @@
 export const blueTheme = {
-  body: "#F5F7FA", // Light gray-blue background
-  text: "#D2691E", // Changed to chocolate color
+  body: "#F5F7FA", 
+  text: "#D2691E", 
   expTxtColor: "#ff0000",
-  highlight: "#D2691E", // Adjusted to match text for consistency (optional)
+  highlight: "#D2691E", 
   dark: "#002d04ff",
-  secondaryText: "#D2691E", // Adjusted to match text (optional)
+  secondaryText: "#D2691E", 
   imageHighlight: "#550000ff",
   compImgHighlight: "#E6E6E6",
   jacketColor: "#550000ff",
@@ -12,7 +12,7 @@ export const blueTheme = {
   splashBg: "#550000ff",
 };
 
-// Other themes remain unchanged
+
 export const brownTheme = {
   body: "#FFFEFD",
   text: "#550000ff",
@@ -195,4 +195,4 @@ export const materialTealTheme = {
   splashBg: "#05505E",
 };
 
-export const chosenTheme = blueTheme; // Remains blueTheme with updated chocolate color
+export const chosenTheme = blueTheme;
