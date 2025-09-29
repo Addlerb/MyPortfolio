@@ -1,0 +1,84 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center the entire section */
+  width: 100%;
+  padding: 60px 30px; /* Increased padding */
+  text-align: center; /* Center text content */
+}
+
+.educations-header-div {
+  text-align: center; /* Center the header */
+  margin-bottom: 50px; /* Increased separation */
+  width: 100%; /* Ensure full width for centering */
+}
+
+.deg-button {
+  font-size: 18px; /* Larger button text */
+  letter-spacing: 1.2px;
+  font-weight: 700;
+  color: rgb(16, 110, 234);
+  display: inline-block;
+  text-transform: uppercase;
+  padding: 14px 30px; /* Larger padding */
+  margin: 0;
+  background: rgb(231, 241, 253);
+  border-radius: 50px;
+}
+
+.educations-header {
+  font-size: 52px; /* Larger header */
+  font-family: "Google Sans Medium";
+  text-align: center; /* Center the header */
+  margin: 12px 0;
+}
+
+.educations-body-div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Left-align cards */
+  gap: 50px; /* Increased gap */
+  width: 100%;
+  max-width: 1400px; /* Wider cards */
+  padding-left: 100px; /* Stronger indent */
+}
+
+@media (max-width: 1380px) {
+  .educations-header {
+    font-size: 46px;
+  }
+  .educations-body-div {
+    max-width: 1200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 40px 20px;
+  }
+  .educations-header {
+    font-size: 38px;
+  }
+  .educations-body-div {
+    gap: 40px;
+    padding-left: 50px; /* Reduced indent */
+    max-width: 100%;
+  }
+  .deg-button {
+    font-size: 16px;
+    padding: 12px 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .educations-header {
+    font-size: 32px;
+  }
+  .deg-button {
+    font-size: 14px;
+    padding: 10px 22px;
+  }
+  .educations-body-div {
+    padding-left: 30px;
+  }
+}

@@ -1,0 +1,88 @@
+.certification-card {
+  flex: 0 0 auto;
+  min-width: 250px;
+  max-width: 300px;
+  border: 0.2px solid rgba(14, 107, 168, 0.467);
+  border-radius: 8px;
+  padding: 15px;
+  text-align: left;
+}
+
+.cert-header {
+  margin: 0;
+  border-radius: 8px 8px 0 0;
+  color: var(--text); /* Uses theme.text (now #D2691E) */
+}
+
+.logo_img {
+  width: 100%;
+  max-width: 80px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.cert-body {
+  margin: 0;
+}
+
+.cert-body-title {
+  font-family: "Google Sans Medium";
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+  color: var(--text); /* Uses theme.text (now #D2691E) */
+}
+
+.cert-body-subtitle {
+  font-family: "Google Sans Regular";
+  font-size: 14px;
+  margin: 0 0 5px 0;
+  color: var(--secondaryText); /* Uses theme.secondaryText (now #D2691E) */
+}
+
+.cert-body-year {
+  font-family: "Google Sans Regular";
+  font-size: 14px;
+  margin: 0 0 10px 0;
+  color: var(--secondaryText); /* Uses theme.secondaryText (now #D2691E) */
+}
+
+.credential-link button {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-family: "Google Sans Regular";
+  background: rgb(231, 241, 253);
+  border: 1px solid rgb(16, 110, 234);
+  border-radius: 5px;
+  cursor: pointer;
+  color: rgb(16, 110, 234);
+}
+
+@media (max-width: 768px) {
+  .certification-card {
+    min-width: 220px;
+    max-width: 100%;
+  }
+  .logo_img {
+    max-width: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .certification-card {
+    min-width: 200px;
+  }
+  .cert-body-title {
+    font-size: 16px;
+  }
+  .cert-body-subtitle {
+    font-size: 13px;
+  }
+  .cert-body-year {
+    font-size: 12px;
+  }
+  .credential-link button {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
