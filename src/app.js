@@ -6,14 +6,13 @@ import { materialDarkTheme, materialLightTheme } from "./theme";
 import { GlobalStyles } from "./global";
 
 function App() {
-  const [theme, setTheme] = useState(materialDarkTheme); // Start with dark mode
+  const [theme, setTheme] = useState(materialDarkTheme); 
   const toggleTheme = () => {
     console.log("Toggling theme - Current state:", theme.body);
     const newTheme = theme === materialDarkTheme ? materialLightTheme : materialDarkTheme;
     setTheme(newTheme);
-    // Use a callback to log the updated state after render
     setTimeout(() => {
-      console.log("Toggled theme - Updated state:", theme.body); // This might still show old state due to closure
+      console.log("Toggled theme - Updated state:", theme.body); 
     }, 0);
   };
 

@@ -41,7 +41,7 @@ const Home = (props) => {
         <Greeting theme={theme} />
       </section>
       <section id="about" style={{ color: theme.text }}>
-        {/* Add About content or component if needed */}
+        {}
       </section>
       <section id="skills" style={{ color: theme.text }}>
         <Skills theme={theme} />

@@ -23,12 +23,11 @@ body {
   font: 19px / 23px Montserrat, "Montserrat", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #F5F7FA; /* Light gray-blue background */
-  /* Alternative gradient: */
-  /* background: linear-gradient(135deg, #E0E7FF, #F3E8FF); */
+  background-color: #F5F7FA;
+
 }
 
-/* Media Query */
+
 @media (max-width: 1380px) {
   html,
   body {

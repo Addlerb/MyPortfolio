@@ -9,7 +9,7 @@ export default function Skills(props) {
   const allSkills = skills.data.flatMap((item) => item.skills);
 
   return (
-    <div className="main" style={{ backgroundColor: theme.body }}> {/* Removed id="skills" */}
+    <div className="main" style={{ backgroundColor: theme.body }}> {}
       <div className="skills-header-div">
         <p className="skill-button" style={{ color: theme.text }}>
           my skills

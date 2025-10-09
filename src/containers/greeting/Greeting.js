@@ -34,7 +34,7 @@ export default function Greeting(props) {
           </div>
           <div className="greeting-image-div">
             <img
-              src={profileImage} // Use seo.og.image for URL: seo.og.image
+              src={profileImage} 
               alt="Profile"
               className="profile-image"
             />

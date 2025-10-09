@@ -212,4 +212,4 @@ export const themes = [
   materialTealTheme,
 ];
 
-export const chosenTheme = blueTheme; // Default theme
+export const chosenTheme = blueTheme; 

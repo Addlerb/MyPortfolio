@@ -5,7 +5,7 @@
   margin: 0 auto;
   position: relative;
   min-height: 70px;
-  padding-top: 60px; /* Maintain clearance for the original layout */
+  padding-top: 60px; 
 }
 
 .header ul {
@@ -25,11 +25,11 @@
   font-size: 16px;
   font-weight: 600;
   text-decoration: none;
-  transition: color 0.3s ease; /* Smooth hover effect */
+  transition: color 0.3s ease; 
 }
 
 .header li a:hover {
-  color: #highlight; /* Use theme highlight on hover */
+  color: #highlight;
 }
 
 .header .logo {
@@ -47,7 +47,7 @@
   padding: 0 10px;
 }
 
-/* menu */
+
 .menu {
   font-family: "Google Sans Regular";
 }
@@ -58,7 +58,7 @@
   transition: max-height 0.2s ease-out;
 }
 
-/* menu icon */
+
 .header .menu-icon {
   cursor: pointer;
   display: inline-block;
@@ -97,7 +97,7 @@
   top: -5px;
 }
 
-/* menu btn */
+
 .header .menu-btn {
   display: none;
 }
@@ -123,11 +123,11 @@
   top: 0;
 }
 
-/* Theme toggle container */
+
 .theme-toggle-container {
   position: fixed;
-  right: 0; /* Keep at extreme right */
-  bottom: 80px; /* Move higher to separate from scroll button */
+  right: 0; 
+  bottom: 80px; 
   z-index: 1000;
   pointer-events: auto !important;
 }
@@ -135,19 +135,19 @@
 .theme-toggle-container button {
   z-index: 1000;
   padding: 5px 10px;
-  font-size: 20px; /* Match inline style for consistency */
+  font-size: 20px; 
   background: none;
   border: 1px solid;
   cursor: pointer;
 }
 
-/* Active link styling */
+
 .active-link {
   font-weight: bold;
-  color: #highlight; /* Inline styles handle this */
+  color: #highlight; 
 }
 
-/* 48em = 768px */
+
 @media (min-width: 48em) {
   .header li {
     float: left;

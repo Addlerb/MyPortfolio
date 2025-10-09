@@ -5,7 +5,7 @@ import { NavLink } from "react-router-dom";
 import { greeting } from "../../portfolio.js";
 import SeoHeader from "../seoHeader/SeoHeader.js";
 
-// Enhanced function to handle smooth scrolling with retry logic
+
 const scrollToSection = (sectionId) => {
   console.log("Scrolling to section:", sectionId);
   const scrollWithRetry = (attempts = 0) => {
@@ -15,7 +15,7 @@ const scrollToSection = (sectionId) => {
       element.scrollIntoView({ behavior: "smooth" });
     } else if (attempts < 3) {
       console.log(`Element not found, retrying... (attempt ${attempts + 1})`);
-      setTimeout(() => scrollWithRetry(attempts + 1), 100); // Retry after 100ms
+      setTimeout(() => scrollWithRetry(attempts + 1), 100);
     } else {
       console.error("Element not found after retries with id:", sectionId);
     }
