@@ -99,7 +99,7 @@ const degrees = {
       degree: "Bachelor's Degree",
       title: "Ladoke Akintola University of Technology",
       subtitle: "B.Tech. in Computer Science",
-      logo_path: "images/LAUTECH_Logo.png",
+      logo_path: "images/LAUTECH_LOGO.png",
     },
     {
       date: "2011-2017",
