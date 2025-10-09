@@ -8,11 +8,11 @@
 }
 
 .skills-header {
-  font-size: 20px;
+  font-size: 28px !important; /* Increased from 22px */
   font-family: "Google Sans Regular";
   text-align: center;
   margin-bottom: 20px;
-  color: var(--text); /* Use theme.text (#D2691E) */
+  color: var(--text); /* Use theme.text (#1E3A8A) */
 }
 
 .skills-header-div {
@@ -23,23 +23,23 @@
 .skills-body-div {
   display: flex;
   justify-content: center;
-  flex-wrap: wrap; /* Allow wrapping for responsiveness */
-  gap: 15px; /* Space between skill cards */
+  flex-wrap: wrap;
+  gap: 15px;
   width: 100%;
   max-width: 1200px;
-  margin: 0 auto; /* Center the container */
+  margin: 0 auto;
 }
 
 .skill-box {
   display: flex;
   flex-direction: row;
   align-items: center;
-  border: 0.2px solid var(--text); /* Use theme.text for border */
+  border: 0.2px solid var(--text);
   padding: 10px;
   min-width: 200px;
   max-width: 300px;
   border-radius: 8px;
-  background: #fff; /* Optional: Add background for card effect */
+  background: #fff;
 }
 
 .skill-img {
@@ -54,52 +54,56 @@
 }
 
 .skills-text {
-  font-size: 16px;
+  font-size: 22px !important; /* Increased from 18px */
   font-family: "Google Sans Medium";
   font-weight: bold;
   margin: 0 0 5px 0;
-  color: var(--text); /* Use theme.text */
+  color: var(--text);
 }
 
 .skills-text2 {
-  font-size: 14px;
+  font-size: 18px !important; /* Increased from 16px */
   font-family: "Google Sans Regular";
   margin: 0;
-  color: var(--secondaryText); /* Use theme.secondaryText */
+  color: var(--secondaryText);
 }
 
 .skill-button {
-  font-size: 13px;
+  font-size: 15px; /* Increased from 13px */
   letter-spacing: 1px;
   font-weight: 700;
-  color: var(--text); /* Use theme.text instead of blue */
+  color: var(--text);
   display: inline-block;
   text-transform: uppercase;
   padding: 8px 20px;
   margin: 0;
-  background: rgb(231, 241, 253);
+  background: rgba(231, 241, 253, 0.8); /* Fixed background syntax */
   border-radius: 50px;
 }
 
 .debug-border {
-  border: 2px solid red; /* Debug: Red border to visualize layout */
+  border: 2px solid red;
 }
 
 /* Media Queries */
 @media (max-width: 1380px) {
-  .skills-header { font-size: 18px; }
+  .skills-header { font-size: 24px !important; } /* Increased from 20px */
   .skill-box { min-width: 180px; max-width: 250px; }
+  .skills-text { font-size: 20px !important; } /* Increased from 16px */
+  .skills-text2 { font-size: 16px !important; } /* Increased from 14px */
 }
 
 @media (max-width: 768px) {
   .skills-body-div { gap: 10px; }
   .skill-box { min-width: 150px; max-width: 200px; padding: 8px; }
-  .skills-text { font-size: 14px; }
-  .skills-text2 { font-size: 12px; }
-  .skill-button { font-size: 12px; padding: 6px 16px; }
+  .skills-text { font-size: 18px !important; } /* Increased from 16px */
+  .skills-text2 { font-size: 15px !important; } /* Increased from 14px */
+  .skill-button { font-size: 14px; padding: 6px 16px; } /* Increased from 12px */
 }
 
 @media (max-width: 480px) {
   .skill-box { min-width: 120px; max-width: 160px; }
   .skill-img { height: 20px; margin-right: 8px; }
+  .skills-text { font-size: 16px !important; } /* Increased from 14px */
+  .skills-text2 { font-size: 14px !important; } /* Increased from 12px */
 }

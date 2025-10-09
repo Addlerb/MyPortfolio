@@ -1,18 +1,22 @@
+// ./global.js
 import { createGlobalStyle } from "styled-components";
 
 export const GlobalStyles = createGlobalStyle`
-  *,
-  *::after,
-  *::before {
+  body {
+    background-color: ${({ theme }) => theme.body};
+    color: ${({ theme }) => theme.text};
+    margin: 0;
+    padding: 0;
+    font-family: "Google Sans Regular", sans-serif;
+    transition: all 0.3s ease;
+  }
+
+  * {
     box-sizing: border-box;
   }
 
-  body {
-    align-items: center;
-    background: ${({ theme }) => theme.body}; /* #F5F7FA from blueTheme */
-    color: ${({ theme }) => theme.text}; /* #001C55 for primary text */
-    display: flex;
-    font-family: Montserrat, sans-serif; /* Matches index.css */
-    transition: all 0.25s linear;
+  a {
+    text-decoration: none;
+    color: inherit;
   }
 `;

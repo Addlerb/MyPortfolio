@@ -9,7 +9,7 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: #4B5EAA;
   min-height: auto;
   display: flex;
   flex-direction: column;
@@ -21,15 +21,15 @@
 }
 
 .App-link {
-  color: #09d3ac;
+  color: #4B5EAA;
 }
 
 h1, h2, .heading {
-  color: #D2691E !important; /* Force chocolate */
+  color: #4B5EAA !important; /* Force chocolate */
 }
 
 .subTitle {
-  color: #D2691E; /* Match chocolate */
+  color: #4B5EAA; /* Match chocolate */
 }
 
 @keyframes fade_down {

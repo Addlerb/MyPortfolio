@@ -1,5 +1,4 @@
-const settings = {
-};
+const settings = {};
 
 // SEO Related settings
 const seo = {
@@ -10,7 +9,7 @@ const seo = {
     title: "Abdulsalam Adeyanju | Software Engineer Portfolio",
     type: "website",
     url: "https://yourportfolio.com",
-    image: "https://yourportfolio.com/images/profile.jpg", 
+    image: "https://yourportfolio.com/images/profile.jpg",
     site_name: "Abdulsalam Adeyanju Portfolio",
   },
   twitter: {
@@ -47,7 +46,7 @@ const socialMediaLinks = [
     name: "Gmail",
     link: "mailto:abdulsalamadeyanju@gmail.com",
     fontAwesomeIcon: "fa-google",
-    backgroundColor: "#D14836",
+    backgroundColor: "#1E3A8A",
   },
   {
     name: "Twitter",
@@ -68,7 +67,7 @@ const skills = {
           image:
             "https://res.cloudinary.com/dvd8hlffl/image/upload/v1704991866/type_j3bfue.png",
           skill:
-            "HTML, CSS, JavaScript, TypeScript, Reactjs, Nextjs, React Native, PHP, MySQL, Tailwind, Shadcn, Bootstrap, Mantine UI",
+            "HTML, CSS, JavaScript, TypeScript, Reactjs, Nextjs, React Native, PHP, Python, MySQL, Tailwind, Bootstrap, Mantine UI",
         },
         {
           title: "Version Control / Collaboration",
@@ -86,7 +85,7 @@ const skills = {
         {
           title: "Others",
           skill:
-            "Mathematics and Statistics, Machine Learning and Artificial Intelligence, Computer Engineering, Microsoft Excel, Problem-Solving, Administrative Management",
+            "Artificial Intelligence, Computer Engineering, Microsoft Excel, Microsoft Word, Microsoft Powerpoint, Problem-Solving, Administrative Management",
         },
       ],
     },
@@ -100,12 +99,14 @@ const degrees = {
       degree: "Bachelor's Degree",
       title: "Ladoke Akintola University of Technology",
       subtitle: "B.Tech. in Computer Science",
+      logo_path: "images/LAUTECH_Logo.png",
     },
     {
       date: "2011-2017",
       degree: "High School",
       title: "Federal Government College, Ogbomoso, Oyo State",
       subtitle: "SSCE",
+      logo_path: "images/FGC_Ogbomoso_logo.png",
     },
   ],
 };
@@ -150,12 +151,11 @@ const certifications = {
       logo_path: "/images/summer-code-logo.png",
       certificate_link: "",
       alt_name: "Summer Code School",
-      color_code: "#4285F4",
+      color_code: "#4B5EAA",
     },
   ],
 };
 
-// Experience Page
 const experience = {
   title: "Experience",
   subtitle: "Work, Internship, and Volunteership",
@@ -195,14 +195,13 @@ const experience = {
           location: "Oyo, Oyo State, Nigeria",
           description:
             "Created and edited official documents and correspondences. Provided computer training and user support on basic hardware/software issues. Oversaw office IT equipment maintenance and administrative assistance.",
-          color: "#8B4513",
+          color: "#4B5EAA",
         },
       ],
     },
   ],
 };
 
-// Projects Page
 const projects = {
   title: "Projects",
   subtitle: "My Recent Works",

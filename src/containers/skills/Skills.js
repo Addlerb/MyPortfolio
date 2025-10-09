@@ -9,9 +9,11 @@ export default function Skills(props) {
   const allSkills = skills.data.flatMap((item) => item.skills);
 
   return (
-    <div className="main" id="skills">
+    <div className="main" style={{ backgroundColor: theme.body }}> {/* Removed id="skills" */}
       <div className="skills-header-div">
-        <p className="skill-button">my skills</p>
+        <p className="skill-button" style={{ color: theme.text }}>
+          my skills
+        </p>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -19,20 +21,19 @@ export default function Skills(props) {
         >
           <h2
             className="skills-header"
-            style={{
-              color: theme.text,
-              fontFamily: "Google Sans Regular",
-              fontSize: "20px",
-              textAlign: "center",
-            }}
+            style={{ color: theme.text, textAlign: "center", backgroundColor: theme.body }}
           >
             Some of my <span style={{ color: theme.text }}>skills</span> and technologies
           </h2>
         </motion.div>
       </div>
-      <div className="skills-body-div">
+      <div className="skills-body-div" style={{ backgroundColor: theme.body }}>
         {allSkills.map((skill) => (
-          <div key={skill.title} className="skill-box" style={{ borderColor: theme.text }}>
+          <div
+            key={skill.title}
+            className="skill-box"
+            style={{ borderColor: theme.text, backgroundColor: theme.body }}
+          >
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}

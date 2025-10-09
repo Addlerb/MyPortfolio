@@ -1,17 +1,17 @@
+// ./theme.js
 export const blueTheme = {
-  body: "#F5F7FA", 
-  text: "#D2691E", 
+  body: "#F5F7FA",
+  text: "#1E3A8A",
   expTxtColor: "#ff0000",
-  highlight: "#D2691E", 
+  highlight: "#F97316",
   dark: "#002d04ff",
-  secondaryText: "#D2691E", 
+  secondaryText: "#4B5EAA",
   imageHighlight: "#550000ff",
   compImgHighlight: "#E6E6E6",
   jacketColor: "#550000ff",
   headerColor: "#a80e1b77",
   splashBg: "#550000ff",
 };
-
 
 export const brownTheme = {
   body: "#FFFEFD",
@@ -195,4 +195,21 @@ export const materialTealTheme = {
   splashBg: "#05505E",
 };
 
-export const chosenTheme = blueTheme;
+export const themes = [
+  blueTheme,
+  brownTheme,
+  purpleTheme,
+  greenTheme,
+  redTheme,
+  blackTheme,
+  pinkTheme,
+  violetTheme,
+  tealTheme,
+  orangeTheme,
+  yellowTheme,
+  materialDarkTheme,
+  materialLightTheme,
+  materialTealTheme,
+];
+
+export const chosenTheme = blueTheme; // Default theme

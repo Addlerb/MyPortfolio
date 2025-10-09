@@ -1,8 +1,9 @@
 import React from "react";
 import "./Greeting.css";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
-import { greeting } from "../../portfolio";
+import { greeting, seo } from "../../portfolio.js"; 
 import { motion } from "framer-motion";
+import profileImage from "../../assets/images/Adeyanju Abdulsalam Passport.jpg"; 
 
 export default function Greeting(props) {
   const theme = props.theme;
@@ -32,7 +33,11 @@ export default function Greeting(props) {
             </div>
           </div>
           <div className="greeting-image-div">
-            {}
+            <img
+              src={profileImage} // Use seo.og.image for URL: seo.og.image
+              alt="Profile"
+              className="profile-image"
+            />
           </div>
         </div>
       </div>
