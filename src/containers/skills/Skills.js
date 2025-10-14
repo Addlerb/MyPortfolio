@@ -4,26 +4,46 @@ import Button from "../../components/button/Button";
 import { skills } from "../../portfolio";
 import "./Skills.css";
 
+function isDark(bgColor) {
+  const darkBackgrounds = ["#263238", "#1d0c41", "#000000", "#031E26", "#21052C"];
+  return darkBackgrounds.includes(bgColor.toLowerCase());
+}
+
 export default function Skills(props) {
   const theme = props.theme;
   const allSkills = skills.data.flatMap((item) => item.skills);
 
+  const headingColor = isDark(theme.body) ? "#fff" : "#55198b";
+
   return (
-    <div className="main" style={{ backgroundColor: theme.body }}> {}
+    <div className="main" style={{ backgroundColor: theme.body }}>
       <div className="skills-header-div">
-        <p className="skill-button" style={{ color: theme.text }}>
-          my skills
-        </p>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 2 }}
+          transition={{ duration: 1 }}
         >
+          <div
+            className="section-pill"
+            style={{
+              color: isDark(theme.body) ? "#1e40af" : "#1e40af",
+              fontWeight: 700,
+              backgroundColor: "#e7f1fd",
+            }}
+          >
+            MY SKILLS
+          </div>
           <h2
             className="skills-header"
-            style={{ color: theme.text, textAlign: "center", backgroundColor: theme.body }}
+            style={{
+              color: headingColor,
+              textAlign: "center",
+              backgroundColor: theme.body,
+              textShadow: isDark(theme.body) ? "0 2px 8px rgba(0,0,0,0.2)" : "none",
+              fontSize: "24px", 
+            }}
           >
-            Some of my <span style={{ color: theme.text }}>skills</span> and technologies
+            Some of my skill and technologies
           </h2>
         </motion.div>
       </div>
@@ -57,12 +77,13 @@ export default function Skills(props) {
           </div>
         ))}
       </div>
-      <Button
-        text="More Skills"
-        className="skill-button"
-        href="https://www.linkedin.com/in/abdulsalam-adeyanju-4319b5182/"
-        theme={theme}
-      />
+      <div className="skills-footer">
+        <Button
+          text="More Skills"
+          href="https://www.linkedin.com/in/abdulsalam-adeyanju-4319b5182/"
+          theme={theme}
+        />
+      </div>
     </div>
   );
 }

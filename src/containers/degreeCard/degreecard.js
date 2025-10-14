@@ -11,6 +11,8 @@ const DegreeCard = (props) => {
     setImageError(true);
   };
 
+  const headerTextColor = "#ffffff !important";
+
   return (
     <div className="degree-card">
       <motion.div
@@ -21,10 +23,28 @@ const DegreeCard = (props) => {
         <div className="card-body" style={{ width: "100%" }}>
           <div
             className="body-header"
-            style={{ backgroundColor: "#001c55", color: "#ecf9fe" }}
+            style={{ backgroundColor: "#001c55", color: headerTextColor }}
           >
-            <p className="card-title">{degree.date}</p>
-            <p className="card-title">{degree.degree}</p>
+            <p
+              className="card-title"
+              style={{
+                fontWeight: 700,
+                color: "#ffffff",
+                textShadow: "0 1px 2px rgba(0, 0, 0, 0.3)",
+              }}
+            >
+              {degree.date}
+            </p>
+            <p
+              className="card-title"
+              style={{
+                fontWeight: 700,
+                color: "#ffffff",
+                textShadow: "0 1px 2px rgba(0, 0, 0, 0.3)",
+              }}
+            >
+              {degree.degree}
+            </p>
           </div>
           <div className="body-header-title">
             <div className="logo-container">
@@ -34,7 +54,7 @@ const DegreeCard = (props) => {
                   alt={`${degree.title} logo`}
                   className="degree-logo"
                   style={{
-                    borderRadius: "8px", // Keep borderRadius for consistency
+                    borderRadius: "8px",
                   }}
                   onError={handleImageError}
                 />
@@ -43,10 +63,15 @@ const DegreeCard = (props) => {
                   className="logo-fallback"
                   style={{
                     color: theme.text,
-                    backgroundColor: theme.highlight + "20", // Keep semi-transparent background
+                    backgroundColor: theme.highlight + "20",
                   }}
                 >
-                  {degree.title.split(' ').map(word => word[0]).join('').slice(0, 3).toUpperCase()}
+                  {degree.title
+                    .split(" ")
+                    .map((word) => word[0])
+                    .join("")
+                    .slice(0, 3)
+                    .toUpperCase()}
                 </div>
               )}
             </div>

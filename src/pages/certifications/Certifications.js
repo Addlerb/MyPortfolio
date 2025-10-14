@@ -13,17 +13,23 @@ const Certifications = ({ theme }) => {
       transition={{ duration: 1 }}
     >
       <div className="certifications-main" id="certs">
-        <div className="certs-header-div">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 2 }}
+        <div className="certifications-header-div">
+          <div
+            className="section-pill"
+            style={{
+              color: "#1e40af",
+              fontWeight: 700,
+              backgroundColor: "#e7f1fd",
+            }}
           >
-            <p className="certs-button">Certifications</p>
-            <h2 className="certs-header" style={{ color: theme.text, fontFamily: "Google Sans Regular", fontSize: "20px", textAlign: "center" }}>
-              My <span style={{ color: theme.text }}>Certifications</span>
-            </h2>
-          </motion.div>
+            CERTIFICATIONS
+          </div>
+          <h2
+            className="certifications-header"
+            style={{ color: theme.text, textAlign: "center", fontSize: "24px" }}
+          >
+            My Certifications
+          </h2>
         </div>
         <div className="certs-body-div">
           {certifications.certifications.map((cert) => (
@@ -34,12 +40,13 @@ const Certifications = ({ theme }) => {
             />
           ))}
         </div>
-        <Button
-          text="More Certifications"
-          className="certs-button"
-          href="https://www.linkedin.com/in/abdulsalam-adeyanju-4319b5182/"
-          theme={theme}
-        />
+        <div className="certifications-footer">
+          <Button
+            text="More Certifications"
+            href="https://www.linkedin.com/in/abdulsalam-adeyanju-4319b5182/"
+            theme={theme}
+          />
+        </div>
       </div>
     </motion.div>
   );

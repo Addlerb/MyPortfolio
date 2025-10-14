@@ -45,8 +45,16 @@
   font-family: "arial";
   font-weight: bold;
   padding: 0 10px;
+  color: #1e40af !important; 
 }
 
+.header .logo-name.dark-mode {
+  color: #1e40af !important; 
+}
+
+.header .logo-name.light-mode {
+  color: #00008B !important; 
+}
 
 .menu {
   font-family: "Google Sans Regular";
@@ -57,7 +65,6 @@
   max-height: 0;
   transition: max-height 0.2s ease-out;
 }
-
 
 .header .menu-icon {
   cursor: pointer;
@@ -97,7 +104,6 @@
   top: -5px;
 }
 
-
 .header .menu-btn {
   display: none;
 }
@@ -123,7 +129,6 @@
   top: 0;
 }
 
-
 .theme-toggle-container {
   position: fixed;
   right: 0; 
@@ -141,12 +146,10 @@
   cursor: pointer;
 }
 
-
 .active-link {
   font-weight: bold;
   color: #highlight; 
 }
-
 
 @media (min-width: 48em) {
   .header li {

@@ -1,43 +1,134 @@
-.App {
-  text-align: center;
-  background: transparent;
+/* Global CSS Variables */
+:root {
+  --main-text-color: #222;
+  --main-font-family: "Google Sans Regular", Arial, sans-serif;
+  --main-bg-color: #fff;
+  --main-link-color: #55198b;
+  --main-link-hover: #6d2bbd;
+}
+
+/* CSS Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--main-bg-color);
+  color: var(--main-text-color);
+  font-family: var(--main-font-family);
+  font-size: 16px;
+  line-height: 1.6;
   min-height: 100vh;
 }
 
-.App-logo {
-  height: 40vmin;
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--main-text-color);
+  font-family: var(--main-font-family);
+  font-weight: 700;
+  margin-bottom: 0.5em;
 }
 
-.App-header {
-  background-color: #4B5EAA;
-  min-height: auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-  padding: 20px;
+p, span, li, td, th, a {
+  color: var(--main-text-color);
+  font-family: var(--main-font-family);
+  font-weight: 400;
 }
 
-.App-link {
-  color: #4B5EAA;
+a {
+  color: var(--main-link-color);
+  text-decoration: none;
+  transition: color 0.2s;
 }
 
-h1, h2, .heading {
-  color: #4B5EAA !important; /* Force chocolate */
+a:hover {
+  color: var(--main-link-hover);
+  text-decoration: underline;
 }
 
-.subTitle {
-  color: #4B5EAA; /* Match chocolate */
+/* Button (unified style) */
+.main-button {
+  background-color: var(--main-link-color);
+  border: solid 1px var(--main-link-color);
+  color: #fff;
+  font-weight: 700;
+  line-height: 1;
+  width: max-content;
+  padding: 10px 18px;
+  margin-right: 0px;
+  text-align: center;
+  text-decoration: none;
+  font-family: var(--main-font-family);
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  letter-spacing: 2px;
+  border-radius: 50px;
+  transition: background 0.3s, color 0.3s;
 }
 
-@keyframes fade_down {
-  0% { opacity: 0.01; transform: translateY(-20px); transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1), transform 300ms cubic-bezier(0.645, 0.045, 0.355, 1); }
-  100% { opacity: 1; transform: translateY(0px); transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1), transform 300ms cubic-bezier(0.645, 0.045, 0.355, 1); }
+.main-button:hover {
+  background-color: var(--main-link-hover);
+  color: #fff;
 }
 
-@keyframes fade_up {
-  0% { opacity: 0.01; transform: translateY(20px); transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1), transform 300ms cubic-bezier(0.645, 0.045, 0.355, 1); }
-  100% { opacity: 1; transform: translateY(0px); transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1), transform 300ms cubic-bezier(0.645, 0.045, 0.355, 1); }
+/* Section Pill Style (for MY SKILLS, MY PROJECTS, etc.) */
+.section-pill {
+  display: inline-block;
+  background: #e7f1fd;
+  color: #55198b;
+  font-family: "Google Sans Medium", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 10px 32px;
+  border-radius: 50px;
+  margin-bottom: 18px;
+  text-align: center;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(85, 25, 139, 0.08);
+}
+
+/* Utility Classes */
+.text-center {
+  text-align: center;
+}
+
+.text-bold {
+  font-weight: 700;
+}
+
+.text-secondary {
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+  .main-button {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .section-pill {
+    font-size: 15px;
+    padding: 8px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 13px;
+  }
+  .main-button {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .section-pill {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
 }

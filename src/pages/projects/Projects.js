@@ -11,6 +11,17 @@ import WeatherAppImage from "../../assets/images/Weather App.png";
 import QuoteGeneratorImage from "../../assets/images/Random Quote Generator.png";
 import ToDoListImage from "../../assets/images/To Do List.png";
 
+function isDark(bgColor) {
+  const darkBackgrounds = [
+    "#263238",
+    "#1d0c41",
+    "#000000",
+    "#031E26",
+    "#21052C",
+  ];
+  return darkBackgrounds.includes(bgColor.toLowerCase());
+}
+
 const Projects = ({ theme }) => {
   const data = [
     {
@@ -75,29 +86,73 @@ const Projects = ({ theme }) => {
     },
   ];
 
+  const headingColor = isDark(theme.body) ? "#fff" : "#55198b"; // Match Skills.js logic
+
   return (
     <motion.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 1 }}
     >
-      <div className="projects-main" id="projects">
-        <p className="projects-button">My Projects</p>
-        <h2 style={{ color: theme.text }}>
-          Some of the Projects I've{" "}
-          <span style={{ color: theme.text }}>Worked</span> and Collaborated on
-        </h2>
+      <div
+        className="projects-main"
+        id="projects"
+        style={{
+          backgroundColor: theme.background,
+          color: theme.text,
+          transition: "background 0.3s, color 0.3s",
+        }}
+      >
+        <div className="projects-header-div">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1 }}
+          >
+            <div
+              className="section-pill"
+              style={{
+                color: "#1e40af", // Fixed blue, matching Skills.js
+                fontWeight: 700, // Bold, matching Skills.js
+                backgroundColor: "#e7f1fd", // Fixed light blue, matching Skills.js
+                padding: "8px 20px", // Consistent padding
+                borderRadius: "20px", // Rounded pill
+                textAlign: "center",
+                marginBottom: "15px", // Space before subtitle
+              }}
+            >
+              MY PROJECTS
+            </div>
+            <h2
+              className="projects-header"
+              style={{
+                color: headingColor, // Dynamic color (white in dark, purple in light)
+                textAlign: "center",
+                backgroundColor: theme.body,
+                textShadow: isDark(theme.body)
+                  ? "0 2px 8px rgba(0,0,0,0.2)"
+                  : "none", // Shadow in dark mode
+                fontSize: "24px", // Match Skills.js
+              }}
+            >
+              Some of the Projects I've Worked and Collaborated on
+            </h2>
+          </motion.div>
+        </div>
+
         <div className="repo-cards-div-main">
           {data.map((repo) => (
             <GithubRepoCard key={repo.id} repo={repo} theme={theme} />
           ))}
         </div>
-        <Button
-          text="More Projects"
-          className="project-button"
-          href="https://vercel.com/abdulsalam-adeyanjus-projects"
-          theme={theme}
-        />
+
+        <div className="projects-footer">
+          <Button
+            text="More Projects"
+            href="https://vercel.com/abdulsalam-adeyanjus-projects"
+            theme={theme}
+          />
+        </div>
       </div>
     </motion.div>
   );

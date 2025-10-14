@@ -1,7 +1,6 @@
+// src/containers/education/EducationComponent.js
 import React from "react";
 import Educations from "../../containers/education/Educations";
-import Certifications from "../../pages/certifications/Certifications";
-import { certifications } from "../../portfolio";
 import "./EducationComponent.css";
 import { motion } from "framer-motion";
 
@@ -16,9 +15,6 @@ const Education = ({ theme }) => {
         >
           <div className="heading-div"></div>
         </motion.div>
-        {certifications.certifications.length > 0 ? (
-          <Certifications theme={theme} />
-        ) : null}
         <Educations theme={theme} />
       </div>
     </div>

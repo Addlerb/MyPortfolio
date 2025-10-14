@@ -62,11 +62,24 @@ const Experience = ({ theme }) => {
       transition={{ duration: 1 }}
     >
       <div className="experience-main" id="experience">
-        <p className="experience-button">Work Experience</p>
-        <h2 style={{ color: theme.text }}>
-          My Professional{" "}
-          <span style={{ color: theme.text }}>Experience</span>
-        </h2>
+        <div className="experience-header-div">
+          <div
+            className="section-pill"
+            style={{
+              color: "#1e40af",
+              fontWeight: 700,
+              backgroundColor: "#e7f1fd",
+            }}
+          >
+            WORK EXPERIENCE
+          </div>
+          <h2
+            className="experience-header"
+            style={{ color: theme.text, textAlign: "center", fontSize: "24px" }}
+          >
+            My Professional Experience
+          </h2>
+        </div>
         <div className="experience-cards-div-main">
           {experiences.map((exp) => (
             <div key={exp.id} className="experience-card">
@@ -100,12 +113,13 @@ const Experience = ({ theme }) => {
             </div>
           ))}
         </div>
-        <Button
-          text="More Experience"
-          className="experience-button"
-          href="https://www.linkedin.com/in/abdulsalam-adeyanju-4319b5182/"
-          theme={theme}
-        />
+        <div className="experience-footer">
+          <Button
+            text="More Experience"
+            href="https://www.linkedin.com/in/abdulsalam-adeyanju-4319b5182/"
+            theme={theme}
+          />
+        </div>
       </div>
     </motion.div>
   );

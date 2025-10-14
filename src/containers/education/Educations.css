@@ -1,84 +1,100 @@
 .main {
   display: flex;
   flex-direction: column;
-  align-items: center; /* Center the entire section */
+  align-items: center;
   width: 100%;
-  padding: 60px 30px; /* Increased padding */
-  text-align: center; /* Center text content */
+  padding: 60px 30px;
+  text-align: center;
 }
 
 .educations-header-div {
-  text-align: center; /* Center the header */
-  margin-bottom: 50px; /* Increased separation */
-  width: 100%; /* Ensure full width for centering */
+  width: 100%;
+  text-align: center;
+  margin-bottom: 32px;
 }
 
-.deg-button {
-  font-size: 18px; /* Larger button text */
-  letter-spacing: 1.2px;
-  font-weight: 700;
-  color: rgb(16, 110, 234);
+.section-pill {
   display: inline-block;
-  text-transform: uppercase;
-  padding: 14px 30px; /* Larger padding */
-  margin: 0;
-  background: rgb(231, 241, 253);
+  background: #e7f1fd;
+  color: #fff; 
+  font-family: "Google Sans Medium", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 10px 32px;
   border-radius: 50px;
+  margin-bottom: 18px;
+  text-align: center;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(85, 25, 139, 0.08);
 }
 
 .educations-header {
-  font-size: 52px; /* Larger header */
-  font-family: "Google Sans Medium";
-  text-align: center; /* Center the header */
-  margin: 12px 0;
+  font-family: "Google Sans Medium", Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #55198b;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
 }
 
 .educations-body-div {
   display: flex;
   flex-direction: column;
-  align-items: flex-start; /* Left-align cards */
-  gap: 50px; /* Increased gap */
+  align-items: center;
+  gap: 50px;
   width: 100%;
-  max-width: 1400px; /* Wider cards */
-  padding-left: 100px; /* Stronger indent */
+  max-width: 1400px;
+  padding-left: 0;
 }
 
-@media (max-width: 1380px) {
-  .educations-header {
-    font-size: 46px;
-  }
-  .educations-body-div {
-    max-width: 1200px;
-  }
+.educations-footer {
+  width: 100%;
+  text-align: center;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
 }
 
+/* Responsive adjustments */
 @media (max-width: 768px) {
   .main {
     padding: 40px 20px;
   }
-  .educations-header {
-    font-size: 38px;
+  .educations-header-div {
+    margin-bottom: 30px;
   }
   .educations-body-div {
-    gap: 40px;
-    padding-left: 50px; /* Reduced indent */
+    gap: 30px;
     max-width: 100%;
+    padding-left: 0;
   }
-  .deg-button {
-    font-size: 16px;
-    padding: 12px 26px;
+  .educations-header {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+  .section-pill {
+    font-size: 15px;
+    padding: 8px 20px;
   }
 }
 
 @media (max-width: 480px) {
-  .educations-header {
-    font-size: 32px;
+  .main {
+    padding: 16px 4px;
   }
-  .deg-button {
-    font-size: 14px;
-    padding: 10px 22px;
+  .educations-header-div {
+    margin-bottom: 12px;
   }
   .educations-body-div {
-    padding-left: 30px;
+    gap: 10px;
+    padding-left: 0;
+  }
+  .educations-header {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  .section-pill {
+    font-size: 13px;
+    padding: 6px 12px;
   }
 }

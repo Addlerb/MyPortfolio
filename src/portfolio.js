@@ -1,6 +1,5 @@
 const settings = {};
 
-// SEO Related settings
 const seo = {
   title: "Abdulsalam Adeyanju | Software Engineer Portfolio",
   description:
@@ -19,7 +18,6 @@ const seo = {
   },
 };
 
-// Home Page
 const greeting = {
   title: "Abdulsalam Adeyanju",
   logo_name: "MY PORTFOLIO",
